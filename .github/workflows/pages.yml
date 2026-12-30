@@ -1,0 +1,73 @@
+name: Deploy Web 3D Platform to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Resolve Pages base path
+        id: base
+        run: |
+          if [[ "$GITHUB_REPOSITORY" == *.github.io ]]; then
+            echo "value=/" >> "$GITHUB_OUTPUT"
+          else
+            echo "value=/${GITHUB_REPOSITORY#*/}/" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install dependencies
+        working-directory: web
+        run: npm ci
+
+      - name: Restore IFC models from compressed sources
+        working-directory: web
+        run: node scripts/prepare-models.mjs
+
+      - name: Build static site
+        working-directory: web
+        env:
+          VITE_BASE: ${{ steps.base.outputs.value }}
+          # 天地图浏览器端 Key（可选）：在仓库 Settings → Secrets 配置 VITE_TIANDITU_KEY，留空则回退 Esri 影像
+          VITE_TIANDITU_KEY: ${{ secrets.VITE_TIANDITU_KEY }}
+        run: npm run build
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

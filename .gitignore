@@ -1,0 +1,8 @@
+# 仅发布 Web 三维平台代码（web/ 与其 GitHub Pages 工作流）；以下目录不入库
+/work/
+/outputs/
+/server/
+/data/
+/semantic/
+/tools/
+/AGENTS.md

@@ -1,0 +1,1940 @@
+{
+  "schema": "campus.devices.v1",
+  "generatedAt": "2026-12-19T10:20:21.357Z",
+  "source": "demo",
+  "buildings": [
+    {
+      "id": "B01",
+      "name": "A-1 文科教学楼",
+      "modelLayerId": "a1",
+      "componentManifest": "/models/A1/a1-components.json",
+      "centerLocal": [
+        0,
+        0
+      ],
+      "size": [
+        157.19,
+        112.9,
+        42.8
+      ]
+    },
+    {
+      "id": "DORM01",
+      "name": "宿舍楼01",
+      "modelLayerId": "ifc-dorm",
+      "componentManifest": "/models/IFC/dormitory-components.json",
+      "centerLocal": [
+        0,
+        0
+      ],
+      "size": [
+        70.779,
+        39.492,
+        35.95
+      ]
+    }
+  ],
+  "floors": [
+    {
+      "id": "B01--1F",
+      "buildingId": "B01",
+      "storey": "-1F",
+      "level": -1,
+      "name": "地下一层",
+      "elevation": -5.5,
+      "source": "ifc-storey"
+    },
+    {
+      "id": "B01-F1",
+      "buildingId": "B01",
+      "storey": "F1",
+      "level": 1,
+      "name": "一层",
+      "elevation": 0,
+      "source": "ifc-storey"
+    },
+    {
+      "id": "B01-F2",
+      "buildingId": "B01",
+      "storey": "F2",
+      "level": 2,
+      "name": "二层",
+      "elevation": 4.8,
+      "source": "ifc-storey"
+    },
+    {
+      "id": "B01-F3",
+      "buildingId": "B01",
+      "storey": "F3",
+      "level": 3,
+      "name": "三层",
+      "elevation": 9,
+      "source": "ifc-storey"
+    },
+    {
+      "id": "B01-F4",
+      "buildingId": "B01",
+      "storey": "F4",
+      "level": 4,
+      "name": "四层",
+      "elevation": 13.2,
+      "source": "ifc-storey"
+    },
+    {
+      "id": "B01-F5",
+      "buildingId": "B01",
+      "storey": "F5",
+      "level": 5,
+      "name": "五层",
+      "elevation": 17.4,
+      "source": "ifc-storey"
+    },
+    {
+      "id": "DORM01-F1",
+      "buildingId": "DORM01",
+      "storey": "F1",
+      "level": 1,
+      "name": "一层",
+      "elevation": 0,
+      "source": "ifc-storey"
+    },
+    {
+      "id": "DORM01-F2",
+      "buildingId": "DORM01",
+      "storey": "F2",
+      "level": 2,
+      "name": "二层",
+      "elevation": 3.6,
+      "source": "ifc-storey"
+    },
+    {
+      "id": "DORM01-F3",
+      "buildingId": "DORM01",
+      "storey": "F3",
+      "level": 3,
+      "name": "三层",
+      "elevation": 7.2,
+      "source": "ifc-storey"
+    },
+    {
+      "id": "DORM01-F4",
+      "buildingId": "DORM01",
+      "storey": "F4",
+      "level": 4,
+      "name": "四层",
+      "elevation": 10.8,
+      "source": "ifc-storey"
+    },
+    {
+      "id": "DORM01-F5",
+      "buildingId": "DORM01",
+      "storey": "F5",
+      "level": 5,
+      "name": "五层",
+      "elevation": 14.4,
+      "source": "ifc-storey"
+    },
+    {
+      "id": "DORM01-F6",
+      "buildingId": "DORM01",
+      "storey": "F6",
+      "level": 6,
+      "name": "六层",
+      "elevation": 18,
+      "source": "ifc-storey"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "B01--1F-NW",
+      "buildingId": "B01",
+      "floorId": "B01--1F",
+      "name": "地下一层西北区",
+      "centerLocal": [
+        -39.3,
+        28.23,
+        -4.3
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01--1F-NE",
+      "buildingId": "B01",
+      "floorId": "B01--1F",
+      "name": "地下一层东北区",
+      "centerLocal": [
+        39.3,
+        28.23,
+        -4.3
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01--1F-SW",
+      "buildingId": "B01",
+      "floorId": "B01--1F",
+      "name": "地下一层西南区",
+      "centerLocal": [
+        -39.3,
+        -28.23,
+        -4.3
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01--1F-SE",
+      "buildingId": "B01",
+      "floorId": "B01--1F",
+      "name": "地下一层东南区",
+      "centerLocal": [
+        39.3,
+        -28.23,
+        -4.3
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F1-NW",
+      "buildingId": "B01",
+      "floorId": "B01-F1",
+      "name": "一层西北区",
+      "centerLocal": [
+        -39.3,
+        28.23,
+        1.2
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F1-NE",
+      "buildingId": "B01",
+      "floorId": "B01-F1",
+      "name": "一层东北区",
+      "centerLocal": [
+        39.3,
+        28.23,
+        1.2
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F1-SW",
+      "buildingId": "B01",
+      "floorId": "B01-F1",
+      "name": "一层西南区",
+      "centerLocal": [
+        -39.3,
+        -28.23,
+        1.2
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F1-SE",
+      "buildingId": "B01",
+      "floorId": "B01-F1",
+      "name": "一层东南区",
+      "centerLocal": [
+        39.3,
+        -28.23,
+        1.2
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F2-NW",
+      "buildingId": "B01",
+      "floorId": "B01-F2",
+      "name": "二层西北区",
+      "centerLocal": [
+        -39.3,
+        28.23,
+        6
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F2-NE",
+      "buildingId": "B01",
+      "floorId": "B01-F2",
+      "name": "二层东北区",
+      "centerLocal": [
+        39.3,
+        28.23,
+        6
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F2-SW",
+      "buildingId": "B01",
+      "floorId": "B01-F2",
+      "name": "二层西南区",
+      "centerLocal": [
+        -39.3,
+        -28.23,
+        6
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F2-SE",
+      "buildingId": "B01",
+      "floorId": "B01-F2",
+      "name": "二层东南区",
+      "centerLocal": [
+        39.3,
+        -28.23,
+        6
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F3-NW",
+      "buildingId": "B01",
+      "floorId": "B01-F3",
+      "name": "三层西北区",
+      "centerLocal": [
+        -39.3,
+        28.23,
+        10.2
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F3-NE",
+      "buildingId": "B01",
+      "floorId": "B01-F3",
+      "name": "三层东北区",
+      "centerLocal": [
+        39.3,
+        28.23,
+        10.2
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F3-SW",
+      "buildingId": "B01",
+      "floorId": "B01-F3",
+      "name": "三层西南区",
+      "centerLocal": [
+        -39.3,
+        -28.23,
+        10.2
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F3-SE",
+      "buildingId": "B01",
+      "floorId": "B01-F3",
+      "name": "三层东南区",
+      "centerLocal": [
+        39.3,
+        -28.23,
+        10.2
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F4-NW",
+      "buildingId": "B01",
+      "floorId": "B01-F4",
+      "name": "四层西北区",
+      "centerLocal": [
+        -39.3,
+        28.23,
+        14.4
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F4-NE",
+      "buildingId": "B01",
+      "floorId": "B01-F4",
+      "name": "四层东北区",
+      "centerLocal": [
+        39.3,
+        28.23,
+        14.4
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F4-SW",
+      "buildingId": "B01",
+      "floorId": "B01-F4",
+      "name": "四层西南区",
+      "centerLocal": [
+        -39.3,
+        -28.23,
+        14.4
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F4-SE",
+      "buildingId": "B01",
+      "floorId": "B01-F4",
+      "name": "四层东南区",
+      "centerLocal": [
+        39.3,
+        -28.23,
+        14.4
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F5-NW",
+      "buildingId": "B01",
+      "floorId": "B01-F5",
+      "name": "五层西北区",
+      "centerLocal": [
+        -39.3,
+        28.23,
+        18.6
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F5-NE",
+      "buildingId": "B01",
+      "floorId": "B01-F5",
+      "name": "五层东北区",
+      "centerLocal": [
+        39.3,
+        28.23,
+        18.6
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F5-SW",
+      "buildingId": "B01",
+      "floorId": "B01-F5",
+      "name": "五层西南区",
+      "centerLocal": [
+        -39.3,
+        -28.23,
+        18.6
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "B01-F5-SE",
+      "buildingId": "B01",
+      "floorId": "B01-F5",
+      "name": "五层东南区",
+      "centerLocal": [
+        39.3,
+        -28.23,
+        18.6
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F1-NW",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F1",
+      "name": "一层西北区",
+      "centerLocal": [
+        -17.69,
+        9.87,
+        1.2
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F1-NE",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F1",
+      "name": "一层东北区",
+      "centerLocal": [
+        17.69,
+        9.87,
+        1.2
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F1-SW",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F1",
+      "name": "一层西南区",
+      "centerLocal": [
+        -17.69,
+        -9.87,
+        1.2
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F1-SE",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F1",
+      "name": "一层东南区",
+      "centerLocal": [
+        17.69,
+        -9.87,
+        1.2
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F2-NW",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F2",
+      "name": "二层西北区",
+      "centerLocal": [
+        -17.69,
+        9.87,
+        4.8
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F2-NE",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F2",
+      "name": "二层东北区",
+      "centerLocal": [
+        17.69,
+        9.87,
+        4.8
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F2-SW",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F2",
+      "name": "二层西南区",
+      "centerLocal": [
+        -17.69,
+        -9.87,
+        4.8
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F2-SE",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F2",
+      "name": "二层东南区",
+      "centerLocal": [
+        17.69,
+        -9.87,
+        4.8
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F3-NW",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F3",
+      "name": "三层西北区",
+      "centerLocal": [
+        -17.69,
+        9.87,
+        8.4
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F3-NE",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F3",
+      "name": "三层东北区",
+      "centerLocal": [
+        17.69,
+        9.87,
+        8.4
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F3-SW",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F3",
+      "name": "三层西南区",
+      "centerLocal": [
+        -17.69,
+        -9.87,
+        8.4
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F3-SE",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F3",
+      "name": "三层东南区",
+      "centerLocal": [
+        17.69,
+        -9.87,
+        8.4
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F4-NW",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F4",
+      "name": "四层西北区",
+      "centerLocal": [
+        -17.69,
+        9.87,
+        12
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F4-NE",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F4",
+      "name": "四层东北区",
+      "centerLocal": [
+        17.69,
+        9.87,
+        12
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F4-SW",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F4",
+      "name": "四层西南区",
+      "centerLocal": [
+        -17.69,
+        -9.87,
+        12
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F4-SE",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F4",
+      "name": "四层东南区",
+      "centerLocal": [
+        17.69,
+        -9.87,
+        12
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F5-NW",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F5",
+      "name": "五层西北区",
+      "centerLocal": [
+        -17.69,
+        9.87,
+        15.6
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F5-NE",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F5",
+      "name": "五层东北区",
+      "centerLocal": [
+        17.69,
+        9.87,
+        15.6
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F5-SW",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F5",
+      "name": "五层西南区",
+      "centerLocal": [
+        -17.69,
+        -9.87,
+        15.6
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F5-SE",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F5",
+      "name": "五层东南区",
+      "centerLocal": [
+        17.69,
+        -9.87,
+        15.6
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F6-NW",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F6",
+      "name": "六层西北区",
+      "centerLocal": [
+        -17.69,
+        9.87,
+        19.2
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F6-NE",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F6",
+      "name": "六层东北区",
+      "centerLocal": [
+        17.69,
+        9.87,
+        19.2
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F6-SW",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F6",
+      "name": "六层西南区",
+      "centerLocal": [
+        -17.69,
+        -9.87,
+        19.2
+      ],
+      "source": "footprint-quadrant"
+    },
+    {
+      "id": "DORM01-F6-SE",
+      "buildingId": "DORM01",
+      "floorId": "DORM01-F6",
+      "name": "六层东南区",
+      "centerLocal": [
+        17.69,
+        -9.87,
+        19.2
+      ],
+      "source": "footprint-quadrant"
+    }
+  ],
+  "devices": [
+    {
+      "name": "B1 车位检测终端 01",
+      "type": "车位检测终端",
+      "category": "停车管理",
+      "floorId": "B01--1F",
+      "roomId": "B01--1F-NE",
+      "componentNodeName": "el-00763",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：挂在当前 IFC 真实停车位构件上（IfcBuildingElementProxy），点位取构件局部包围盒中心，随模型位姿实时解析；设备为演示数据",
+        "bindingRule": "real-parking-proxy",
+        "hostIfcType": "IfcBuildingElementProxy",
+        "hostLabel": "小汽车停车位 单车位1:小汽车停车位 单车位 2:351370",
+        "hostStorey": "-1F"
+      },
+      "id": "B01-DEV-0001",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T01:00:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "B1 车位检测终端 02",
+      "type": "车位检测终端",
+      "category": "停车管理",
+      "floorId": "B01--1F",
+      "roomId": "B01--1F-NE",
+      "componentNodeName": "el-00746",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：挂在当前 IFC 真实停车位构件上（IfcBuildingElementProxy），点位取构件局部包围盒中心，随模型位姿实时解析；设备为演示数据",
+        "bindingRule": "real-parking-proxy",
+        "hostIfcType": "IfcBuildingElementProxy",
+        "hostLabel": "小汽车停车位 单车位1:小汽车停车位 单车位 2:351247",
+        "hostStorey": "-1F"
+      },
+      "id": "B01-DEV-0002",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T01:07:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "B1 车位检测终端 03",
+      "type": "车位检测终端",
+      "category": "停车管理",
+      "floorId": "B01--1F",
+      "roomId": "B01--1F-NW",
+      "componentNodeName": "el-00859",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：挂在当前 IFC 真实停车位构件上（IfcBuildingElementProxy），点位取构件局部包围盒中心，随模型位姿实时解析；设备为演示数据",
+        "bindingRule": "real-parking-proxy",
+        "hostIfcType": "IfcBuildingElementProxy",
+        "hostLabel": "小汽车停车位 单车位1:小汽车停车位 单车位 2:354829",
+        "hostStorey": "-1F"
+      },
+      "id": "B01-DEV-0003",
+      "buildingId": "B01",
+      "status": "alarm",
+      "updatedAt": "2026-11-25T01:14:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "B1 车位检测终端 04",
+      "type": "车位检测终端",
+      "category": "停车管理",
+      "floorId": "B01--1F",
+      "roomId": "B01--1F-NW",
+      "componentNodeName": "el-00849",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：挂在当前 IFC 真实停车位构件上（IfcBuildingElementProxy），点位取构件局部包围盒中心，随模型位姿实时解析；设备为演示数据",
+        "bindingRule": "real-parking-proxy",
+        "hostIfcType": "IfcBuildingElementProxy",
+        "hostLabel": "小汽车停车位 单车位1:小汽车停车位 单车位 2:354429",
+        "hostStorey": "-1F"
+      },
+      "id": "B01-DEV-0004",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T01:21:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "B1 车位检测终端 05",
+      "type": "车位检测终端",
+      "category": "停车管理",
+      "floorId": "B01--1F",
+      "roomId": "B01--1F-SE",
+      "componentNodeName": "el-00670",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：挂在当前 IFC 真实停车位构件上（IfcBuildingElementProxy），点位取构件局部包围盒中心，随模型位姿实时解析；设备为演示数据",
+        "bindingRule": "real-parking-proxy",
+        "hostIfcType": "IfcBuildingElementProxy",
+        "hostLabel": "小汽车停车位 单车位1:小汽车停车位 单车位 2:347098",
+        "hostStorey": "-1F"
+      },
+      "id": "B01-DEV-0005",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T01:28:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "B1 车位检测终端 06",
+      "type": "车位检测终端",
+      "category": "停车管理",
+      "floorId": "B01--1F",
+      "roomId": "B01--1F-SE",
+      "componentNodeName": "el-00706",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：挂在当前 IFC 真实停车位构件上（IfcBuildingElementProxy），点位取构件局部包围盒中心，随模型位姿实时解析；设备为演示数据",
+        "bindingRule": "real-parking-proxy",
+        "hostIfcType": "IfcBuildingElementProxy",
+        "hostLabel": "小汽车停车位 单车位1:小汽车停车位 单车位 2:349315",
+        "hostStorey": "-1F"
+      },
+      "id": "B01-DEV-0006",
+      "buildingId": "B01",
+      "status": "alarm",
+      "updatedAt": "2026-11-25T01:35:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "B1 车位检测终端 07",
+      "type": "车位检测终端",
+      "category": "停车管理",
+      "floorId": "B01--1F",
+      "roomId": "B01--1F-SW",
+      "componentNodeName": "el-00685",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：挂在当前 IFC 真实停车位构件上（IfcBuildingElementProxy），点位取构件局部包围盒中心，随模型位姿实时解析；设备为演示数据",
+        "bindingRule": "real-parking-proxy",
+        "hostIfcType": "IfcBuildingElementProxy",
+        "hostLabel": "小汽车停车位 单车位1:小汽车停车位 单车位 2:347574",
+        "hostStorey": "-1F"
+      },
+      "id": "B01-DEV-0007",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T01:42:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "B1 车位检测终端 08",
+      "type": "车位检测终端",
+      "category": "停车管理",
+      "floorId": "B01--1F",
+      "roomId": "B01--1F-SW",
+      "componentNodeName": "el-00665",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：挂在当前 IFC 真实停车位构件上（IfcBuildingElementProxy），点位取构件局部包围盒中心，随模型位姿实时解析；设备为演示数据",
+        "bindingRule": "real-parking-proxy",
+        "hostIfcType": "IfcBuildingElementProxy",
+        "hostLabel": "小汽车停车位 单车位1:小汽车停车位 单车位 2:347058",
+        "hostStorey": "-1F"
+      },
+      "id": "B01-DEV-0008",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T01:49:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "地下一层配电柜",
+      "type": "配电柜",
+      "category": "电气",
+      "floorId": "B01--1F",
+      "roomId": "B01--1F-NW",
+      "componentNodeName": "el-00157",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 250mm:314707",
+        "hostStorey": "-1F"
+      },
+      "id": "B01-DEV-0009",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T01:56:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "地下一层排烟风机",
+      "type": "排烟风机",
+      "category": "暖通",
+      "floorId": "B01--1F",
+      "roomId": "B01--1F-NE",
+      "componentNodeName": "el-07442",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "HW-矩形柱:Z0-600x600:571421",
+        "hostStorey": "基础顶"
+      },
+      "id": "B01-DEV-0010",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T02:03:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "地下一层消防泵控制柜",
+      "type": "控制柜",
+      "category": "消防",
+      "floorId": "B01--1F",
+      "roomId": "B01--1F-SW",
+      "componentNodeName": "el-07623",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "HW-矩形柱:Z0-3-600x600:571783",
+        "hostStorey": "基础顶"
+      },
+      "id": "B01-DEV-0011",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T02:10:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "地下一层充电桩管理主机",
+      "type": "管理主机",
+      "category": "停车管理",
+      "floorId": "B01--1F",
+      "roomId": "B01--1F-SE",
+      "componentNodeName": "el-00559",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 200mm:330242",
+        "hostStorey": "-1F"
+      },
+      "id": "B01-DEV-0012",
+      "buildingId": "B01",
+      "status": "offline",
+      "updatedAt": "2026-11-25T02:17:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "地下一层应急照明配电箱",
+      "type": "配电箱",
+      "category": "电气",
+      "floorId": "B01--1F",
+      "roomId": "B01--1F-NW",
+      "componentNodeName": "el-07552",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "HW-矩形柱:Z0-4-800x700:571641",
+        "hostStorey": "基础顶"
+      },
+      "id": "B01-DEV-0013",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T02:24:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "一层配电柜",
+      "type": "配电柜",
+      "category": "电气",
+      "floorId": "B01-F1",
+      "roomId": "B01-F1-NW",
+      "componentNodeName": "el-01322",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 150mm:360181",
+        "hostStorey": "-0.45"
+      },
+      "id": "B01-DEV-0014",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T02:31:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "一层空调机组",
+      "type": "空调机组",
+      "category": "暖通",
+      "floorId": "B01-F1",
+      "roomId": "B01-F1-NE",
+      "componentNodeName": "el-15046",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "HW-矩形柱:Z0-1-500x500:611461",
+        "hostStorey": "F15"
+      },
+      "id": "B01-DEV-0015",
+      "buildingId": "B01",
+      "status": "alarm",
+      "updatedAt": "2026-11-25T02:38:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "一层新风机组",
+      "type": "新风机组",
+      "category": "暖通",
+      "floorId": "B01-F1",
+      "roomId": "B01-F1-SW",
+      "componentNodeName": "el-08268",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "HW-矩形柱:KZ-27-700x600:577039",
+        "hostStorey": "结构1F"
+      },
+      "id": "B01-DEV-0016",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T02:45:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "一层照明控制箱",
+      "type": "照明控制箱",
+      "category": "电气",
+      "floorId": "B01-F1",
+      "roomId": "B01-F1-SE",
+      "componentNodeName": "el-01899",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 200mm 2:390506",
+        "hostStorey": "-0.45"
+      },
+      "id": "B01-DEV-0017",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T02:52:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "一层安防弱电箱",
+      "type": "弱电箱",
+      "category": "安防",
+      "floorId": "B01-F1",
+      "roomId": "B01-F1-NW",
+      "componentNodeName": "el-01321",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 150mm:360180",
+        "hostStorey": "-0.45"
+      },
+      "id": "B01-DEV-0018",
+      "buildingId": "B01",
+      "status": "alarm",
+      "updatedAt": "2026-11-25T02:59:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "二层配电柜",
+      "type": "配电柜",
+      "category": "电气",
+      "floorId": "B01-F2",
+      "roomId": "B01-F2-NW",
+      "componentNodeName": "el-03697",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 150mm:458985",
+        "hostStorey": "2F"
+      },
+      "id": "B01-DEV-0019",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T03:06:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "二层空调机组",
+      "type": "空调机组",
+      "category": "暖通",
+      "floorId": "B01-F2",
+      "roomId": "B01-F2-NE",
+      "componentNodeName": "el-08818",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "HW-矩形柱:KZ-52-700x600:581043",
+        "hostStorey": "结构2F"
+      },
+      "id": "B01-DEV-0020",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T03:13:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "二层新风机组",
+      "type": "新风机组",
+      "category": "暖通",
+      "floorId": "B01-F2",
+      "roomId": "B01-F2-SW",
+      "componentNodeName": "el-08799",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "HW-矩形柱:KZ-27-600x600:581005",
+        "hostStorey": "结构2F"
+      },
+      "id": "B01-DEV-0021",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T03:20:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "二层照明控制箱",
+      "type": "照明控制箱",
+      "category": "电气",
+      "floorId": "B01-F2",
+      "roomId": "B01-F2-SE",
+      "componentNodeName": "el-03102",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 200mm 2:438016",
+        "hostStorey": "2F"
+      },
+      "id": "B01-DEV-0022",
+      "buildingId": "B01",
+      "status": "alarm",
+      "updatedAt": "2026-11-25T03:27:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "二层弱电箱",
+      "type": "弱电箱",
+      "category": "安防",
+      "floorId": "B01-F2",
+      "roomId": "B01-F2-NW",
+      "componentNodeName": "el-03698",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 150mm:458989",
+        "hostStorey": "2F"
+      },
+      "id": "B01-DEV-0023",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T03:34:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "三层配电柜",
+      "type": "配电柜",
+      "category": "电气",
+      "floorId": "B01-F3",
+      "roomId": "B01-F3-NW",
+      "componentNodeName": "el-05036",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 150mm:475872",
+        "hostStorey": "3F"
+      },
+      "id": "B01-DEV-0024",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T03:41:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "三层空调机组",
+      "type": "空调机组",
+      "category": "暖通",
+      "floorId": "B01-F3",
+      "roomId": "B01-F3-NE",
+      "componentNodeName": "el-08887",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "HW-矩形柱:KZ-52-700x600:581181",
+        "hostStorey": "结构3F"
+      },
+      "id": "B01-DEV-0025",
+      "buildingId": "B01",
+      "status": "alarm",
+      "updatedAt": "2026-11-25T03:48:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "三层新风机组",
+      "type": "新风机组",
+      "category": "暖通",
+      "floorId": "B01-F3",
+      "roomId": "B01-F3-SW",
+      "componentNodeName": "el-08868",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "HW-矩形柱:KZ-27-600x600:581143",
+        "hostStorey": "结构3F"
+      },
+      "id": "B01-DEV-0026",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T03:55:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "三层照明控制箱",
+      "type": "照明控制箱",
+      "category": "电气",
+      "floorId": "B01-F3",
+      "roomId": "B01-F3-SE",
+      "componentNodeName": "el-04178",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 200mm 2:463865",
+        "hostStorey": "3F"
+      },
+      "id": "B01-DEV-0027",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T04:02:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "三层弱电箱",
+      "type": "弱电箱",
+      "category": "安防",
+      "floorId": "B01-F3",
+      "roomId": "B01-F3-NW",
+      "componentNodeName": "el-05035",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 150mm:475871",
+        "hostStorey": "3F"
+      },
+      "id": "B01-DEV-0028",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T04:09:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "四层配电柜",
+      "type": "配电柜",
+      "category": "电气",
+      "floorId": "B01-F4",
+      "roomId": "B01-F4-NW",
+      "componentNodeName": "el-06253",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 150mm:481547",
+        "hostStorey": "4F"
+      },
+      "id": "B01-DEV-0029",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T04:16:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "四层空调机组",
+      "type": "空调机组",
+      "category": "暖通",
+      "floorId": "B01-F4",
+      "roomId": "B01-F4-NE",
+      "componentNodeName": "el-08991",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "HW-矩形柱:KZ-52-700x600:581389",
+        "hostStorey": "结构4F"
+      },
+      "id": "B01-DEV-0030",
+      "buildingId": "B01",
+      "status": "alarm",
+      "updatedAt": "2026-11-25T04:23:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "四层新风机组",
+      "type": "新风机组",
+      "category": "暖通",
+      "floorId": "B01-F4",
+      "roomId": "B01-F4-SW",
+      "componentNodeName": "el-08972",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "HW-矩形柱:KZ-27-600x600:581351",
+        "hostStorey": "结构4F"
+      },
+      "id": "B01-DEV-0031",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T04:30:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "四层照明控制箱",
+      "type": "照明控制箱",
+      "category": "电气",
+      "floorId": "B01-F4",
+      "roomId": "B01-F4-SE",
+      "componentNodeName": "el-05444",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 200mm 2:480022",
+        "hostStorey": "4F"
+      },
+      "id": "B01-DEV-0032",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T04:37:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "四层弱电箱",
+      "type": "弱电箱",
+      "category": "安防",
+      "floorId": "B01-F4",
+      "roomId": "B01-F4-NW",
+      "componentNodeName": "el-06252",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 150mm:481546",
+        "hostStorey": "4F"
+      },
+      "id": "B01-DEV-0033",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T04:44:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "五层配电柜",
+      "type": "配电柜",
+      "category": "电气",
+      "floorId": "B01-F5",
+      "roomId": "B01-F5-NW",
+      "componentNodeName": "el-06962",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 150mm 2:496971",
+        "hostStorey": "5F"
+      },
+      "id": "B01-DEV-0034",
+      "buildingId": "B01",
+      "status": "offline",
+      "updatedAt": "2026-11-25T04:51:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "五层空调机组",
+      "type": "空调机组",
+      "category": "暖通",
+      "floorId": "B01-F5",
+      "roomId": "B01-F5-NE",
+      "componentNodeName": "el-09692",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "HW-矩形柱:KZ-52-600x600:587256",
+        "hostStorey": "结构5F"
+      },
+      "id": "B01-DEV-0035",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T04:58:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "五层新风机组",
+      "type": "新风机组",
+      "category": "暖通",
+      "floorId": "B01-F5",
+      "roomId": "B01-F5-SW",
+      "componentNodeName": "el-09671",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "HW-矩形柱:KZ-27-600x600:587214",
+        "hostStorey": "结构5F"
+      },
+      "id": "B01-DEV-0036",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T05:05:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "五层照明控制箱",
+      "type": "照明控制箱",
+      "category": "电气",
+      "floorId": "B01-F5",
+      "roomId": "B01-F5-SE",
+      "componentNodeName": "el-07059",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 150mm 2:499104",
+        "hostStorey": "5F"
+      },
+      "id": "B01-DEV-0037",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T05:12:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "生活水泵",
+      "type": "水泵",
+      "category": "给排水",
+      "floorId": "B01-F1",
+      "roomId": "B01-F1-NE",
+      "componentNodeName": "el-15047",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "HW-矩形柱:Z0-1-500x500:611463",
+        "hostStorey": "F15"
+      },
+      "id": "B01-DEV-0038",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T05:19:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "消防稳压泵",
+      "type": "水泵",
+      "category": "消防",
+      "floorId": "B01-F1",
+      "roomId": "B01-F1-NE",
+      "componentNodeName": "el-01831",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:常规 - 150mm:387365",
+        "hostStorey": "1F"
+      },
+      "id": "B01-DEV-0039",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T05:26:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "室外箱变",
+      "type": "箱式变电站",
+      "category": "供电",
+      "floorId": null,
+      "roomId": null,
+      "componentNodeName": null,
+      "locateBasis": "unlocated",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "室外箱变属场地设备，当前 BIM 模型仅含建筑构件、不含室外设备/场地构件；待接入场地模型或现场确认后再上图"
+      },
+      "id": "B01-DEV-0040",
+      "buildingId": "B01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T05:33:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "空调外机 01",
+      "type": "空调外机",
+      "category": "暖通",
+      "floorId": "DORM01-F1",
+      "roomId": "DORM01-F1-NW",
+      "componentNodeName": "el-00273",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "混凝土 - 矩形 - 柱:1F-GBZ1:360335",
+        "hostStorey": "1F"
+      },
+      "id": "DORM01-DEV-0001",
+      "buildingId": "DORM01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T05:40:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "空调外机 02",
+      "type": "空调外机",
+      "category": "暖通",
+      "floorId": "DORM01-F1",
+      "roomId": "DORM01-F1-NE",
+      "componentNodeName": "el-00292",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "混凝土 - 矩形 - 柱:1F-GBZ1:366169",
+        "hostStorey": "1F"
+      },
+      "id": "DORM01-DEV-0002",
+      "buildingId": "DORM01",
+      "status": "alarm",
+      "updatedAt": "2026-11-25T05:47:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "生活热水器 01",
+      "type": "热水器",
+      "category": "给排水",
+      "floorId": "DORM01-F1",
+      "roomId": "DORM01-F1-NE",
+      "componentNodeName": "el-00303",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "混凝土 - 矩形 - 柱:1F-GBZ2:368126",
+        "hostStorey": "1F"
+      },
+      "id": "DORM01-DEV-0003",
+      "buildingId": "DORM01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T05:54:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "首层配电箱",
+      "type": "配电箱",
+      "category": "电气",
+      "floorId": "DORM01-F1",
+      "roomId": "DORM01-F1-NW",
+      "componentNodeName": "el-03525",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:A-5-1外墙1 200mm（碳灰色涂料）:848838",
+        "hostStorey": "1F"
+      },
+      "id": "DORM01-DEV-0004",
+      "buildingId": "DORM01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T06:01:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "水泵控制柜",
+      "type": "控制柜",
+      "category": "给排水",
+      "floorId": "DORM01-F1",
+      "roomId": "DORM01-F1-NW",
+      "componentNodeName": "el-00271",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "混凝土柱 - L形:1F-GBZ6 2:359017",
+        "hostStorey": "1F"
+      },
+      "id": "DORM01-DEV-0005",
+      "buildingId": "DORM01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T06:08:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "楼层照明配电箱",
+      "type": "配电箱",
+      "category": "电气",
+      "floorId": "DORM01-F1",
+      "roomId": "DORM01-F1-NW",
+      "componentNodeName": "el-03522",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:非承重外墙:848832",
+        "hostStorey": "1F"
+      },
+      "id": "DORM01-DEV-0006",
+      "buildingId": "DORM01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T06:15:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "热水循环泵",
+      "type": "水泵",
+      "category": "给排水",
+      "floorId": "DORM01-F1",
+      "roomId": "DORM01-F1-NW",
+      "componentNodeName": "el-00272",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "混凝土 - 矩形 - 柱:1F-GBZ5:359783",
+        "hostStorey": "1F"
+      },
+      "id": "DORM01-DEV-0007",
+      "buildingId": "DORM01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T06:22:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "屋顶太阳能集热器",
+      "type": "集热器",
+      "category": "给排水",
+      "floorId": "DORM01-F6",
+      "roomId": "DORM01-F6-SW",
+      "componentNodeName": "el-00672",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按屋顶方位就近匹配当前 IFC 真实屋面构件作为安装宿主，点位取宿主构件几何中心；设备类型与台账为演示数据",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "混凝土柱 - L形:4F-GBZ2:445708",
+        "hostStorey": "屋顶层"
+      },
+      "id": "DORM01-DEV-0008",
+      "buildingId": "DORM01",
+      "status": "offline",
+      "updatedAt": "2026-11-25T06:29:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "一层公共照明控制箱",
+      "type": "照明控制箱",
+      "category": "电气",
+      "floorId": "DORM01-F1",
+      "roomId": "DORM01-F1-SE",
+      "componentNodeName": "el-03563",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:A-5-1外墙1 200mm（碳灰色涂料）:848916",
+        "hostStorey": "1F"
+      },
+      "id": "DORM01-DEV-0009",
+      "buildingId": "DORM01",
+      "status": "alarm",
+      "updatedAt": "2026-11-25T06:36:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "二层楼层网络交换机",
+      "type": "网络交换机",
+      "category": "弱电",
+      "floorId": "DORM01-F2",
+      "roomId": "DORM01-F2-NW",
+      "componentNodeName": "el-04269",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:200:904322",
+        "hostStorey": "2F"
+      },
+      "id": "DORM01-DEV-0010",
+      "buildingId": "DORM01",
+      "status": "offline",
+      "updatedAt": "2026-11-25T06:43:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "三层消防报警主机",
+      "type": "报警主机",
+      "category": "消防",
+      "floorId": "DORM01-F3",
+      "roomId": "DORM01-F3-NE",
+      "componentNodeName": "el-02430",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:200mm:789819",
+        "hostStorey": "3F"
+      },
+      "id": "DORM01-DEV-0011",
+      "buildingId": "DORM01",
+      "status": "alarm",
+      "updatedAt": "2026-11-25T06:50:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "四层门禁控制器",
+      "type": "门禁控制器",
+      "category": "安防",
+      "floorId": "DORM01-F4",
+      "roomId": "DORM01-F4-SW",
+      "componentNodeName": "el-02010",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:200:673335",
+        "hostStorey": "4F"
+      },
+      "id": "DORM01-DEV-0012",
+      "buildingId": "DORM01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T06:57:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "屋顶消防水箱",
+      "type": "水箱",
+      "category": "消防",
+      "floorId": "DORM01-F6",
+      "roomId": "DORM01-F6-NE",
+      "componentNodeName": "el-00697",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按屋顶方位就近匹配当前 IFC 真实屋面构件作为安装宿主，点位取宿主构件几何中心；设备类型与台账为演示数据",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcWallStandardCase",
+        "hostLabel": "基本墙:Q1:450867",
+        "hostStorey": "屋顶层"
+      },
+      "id": "DORM01-DEV-0013",
+      "buildingId": "DORM01",
+      "status": "normal",
+      "updatedAt": "2026-11-25T07:04:00.000Z",
+      "source": "demo"
+    },
+    {
+      "name": "生活水泵房",
+      "type": "水泵",
+      "category": "给排水",
+      "floorId": "DORM01-F1",
+      "roomId": "DORM01-F1-SW",
+      "componentNodeName": "el-00217",
+      "locateBasis": "component",
+      "anchorLocal": null,
+      "attrs": {
+        "note": "演示绑定：按楼层与房间方位就近匹配当前 IFC 真实构件作为安装宿主，点位取宿主构件几何中心（随模型位姿实时解析）；设备类型与台账为演示数据，非校方真实台账",
+        "bindingRule": "demo-host-nearest-v1",
+        "hostIfcType": "IfcColumn",
+        "hostLabel": "混凝土柱 - L形:1F-GBZ3:338271",
+        "hostStorey": "1F"
+      },
+      "id": "DORM01-DEV-0014",
+      "buildingId": "DORM01",
+      "status": "alarm",
+      "updatedAt": "2026-11-25T07:11:00.000Z",
+      "source": "demo"
+    }
+  ],
+  "meta": {
+    "counts": {
+      "B01": {
+        "total": 40,
+        "locatable": 39,
+        "ratio": 0.975,
+        "component": 39,
+        "room": 0,
+        "floor": 0,
+        "unlocated": 1
+      },
+      "DORM01": {
+        "total": 14,
+        "locatable": 14,
+        "ratio": 1,
+        "component": 14,
+        "room": 0,
+        "floor": 0,
+        "unlocated": 0
+      }
+    },
+    "notes": [
+      "演示数据：非校方真实设备台账，仅用于验证层级模型、定位与交互",
+      "component=绑定当前 IFC 真实构件（设备点位=宿主构件局部包围盒中心，随模型位姿实时解析）",
+      "停车检测终端绑定 -1F 真实停车位构件；其余可上图设备按楼层与房间方位就近匹配真实构件作为演示安装宿主",
+      "unlocated=室外箱变：台账缺少楼层/房间且当前 BIM 不含室外场地设备构件，暂未上图"
+    ],
+    "bindingVersion": "2026-12-19-component-binding"
+  }
+}

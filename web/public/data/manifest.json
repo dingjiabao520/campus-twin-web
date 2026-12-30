@@ -1,0 +1,678 @@
+{
+  "campus": {
+    "code": "WANSHANHU",
+    "name": "郑州科技学院万山湖校区",
+    "origin": {
+      "lng": 113.345596,
+      "lat": 34.702891,
+      "height": 0,
+      "heading": 0
+    },
+    "crs": "EPSG:4490",
+    "note": "校区位于荥阳市万山科教园区：陇海路以南、滨河路以西，西临万山公园，东南望丁店水库（万山湖）。原点取一期总平面红线外包框西南角，origin.height 保持 0 作为局部基准；真实地形由 data/campus-dem.json（总图标高 + SRTM 融合，场坪 235m）提供，运行时会统一叠加到模型、图纸与相机上"
+  },
+  "buildings": [
+    {
+      "code": "B01",
+      "name": "A-1 文科教学楼",
+      "type": "教学建筑",
+      "floors": 5,
+      "height": 26.2,
+      "area": 18600,
+      "local": {
+        "x": 598.5,
+        "y": 810.3
+      },
+      "origin": {
+        "lng": 113.352136,
+        "lat": 34.710219,
+        "height": 0,
+        "heading": 0
+      },
+      "modelVersion": "2026.11-ifc",
+      "ledger": "/models/B01/teaching-building-data.json"
+    }
+  ],
+  "modelLayers": [
+    {
+      "id": "a1",
+      "name": "A-1 文科教学楼",
+      "type": "ifc",
+      "enabled": true,
+      "buildingCode": "B01",
+      "url": "/models/A1/a1-teaching.ifc",
+      "origin": {
+        "lng": 113.352136,
+        "lat": 34.710219,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 0,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 157.19,
+        "width": 112.9,
+        "height": 42.8
+      },
+      "components": "/models/A1/a1-components.json?v=3",
+      "note": "A-1 文科教学楼（IFC2X3）浏览器直读：web-ifc 解析 .ifc 为合批网格并缓存 IndexedDB，15,332 个独立构件、1,697,578 个三角面；7 个使用楼层（-1F、1F–5F、屋顶层，另含基础与结构标高归入「其他标高」）；编辑模式可展开「校准」或拖动场景手柄"
+    },
+    {
+      "id": "ifc-dorm",
+      "name": "宿舍楼01",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.353338,
+        "lat": 34.709676,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 0,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "A-5-1 宿舍楼（IFC2X3）浏览器直读：web-ifc 解析 .ifc 为合批网格并缓存 IndexedDB，5,211 个独立构件、7 个使用楼层（1F–6F、屋顶层，另含 -450 基础顶、23300 屋顶构架、26000 机房顶等非使用标高，归入「其他标高」）；编辑模式可展开「校准」或直接拖动场景手柄。10 栋共用 /models/IFC/dormitory.ifc，替换 IFC 后全部同步更新"
+    },
+    {
+      "id": "oblique",
+      "name": "倾斜摄影",
+      "type": "3dtiles",
+      "enabled": false,
+      "url": "",
+      "origin": {
+        "lng": 113.352136,
+        "lat": 34.710219,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 0,
+      "scale": 1,
+      "heightOffset": -0.2,
+      "opacity": 1,
+      "note": "等待倾斜摄影 3D Tiles 数据：填 tileset.json 地址即可接入"
+    },
+    {
+      "id": "ifc-dorm-02",
+      "name": "宿舍楼02",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.354267,
+        "lat": 34.709676,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 0,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 02：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新"
+    },
+    {
+      "id": "ifc-dorm-03",
+      "name": "宿舍楼03",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.355196,
+        "lat": 34.709676,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 0,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 03：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新"
+    },
+    {
+      "id": "ifc-dorm-04",
+      "name": "宿舍楼04",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.356124,
+        "lat": 34.709676,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 0,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 04：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新"
+    },
+    {
+      "id": "ifc-dorm-05",
+      "name": "宿舍楼05",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.357053,
+        "lat": 34.709676,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 0,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 05：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新"
+    },
+    {
+      "id": "ifc-dorm-06",
+      "name": "宿舍楼06",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.353338,
+        "lat": 34.710173,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 0,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 06：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新"
+    },
+    {
+      "id": "ifc-dorm-08",
+      "name": "宿舍楼08",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.355196,
+        "lat": 34.710173,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 0,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 08：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新"
+    },
+    {
+      "id": "ifc-dorm-09",
+      "name": "宿舍楼09",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.356124,
+        "lat": 34.710173,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 0,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 09：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新"
+    },
+    {
+      "id": "ifc-dorm-10",
+      "name": "宿舍楼10",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.357053,
+        "lat": 34.710173,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 0,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 10：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新"
+    },
+    {
+      "id": "terrain-site",
+      "name": "校园地形（DWG重建）",
+      "type": "3dtiles",
+      "enabled": true,
+      "url": "/models/terrain/tileset.json",
+      "origin": {
+        "lng": 113.34454258,
+        "lat": 34.70489368,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 0,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 1047,
+        "width": 993,
+        "height": 144.4
+      },
+      "note": "DWG 重建地形模型（deliverables/dwg-site-terrain-20261216）仅保留一期有效用地红线范围（边界外轮廓内，约 1047m×993m）；边界沿地形向下拉伸剖面墙并封底至海拔 130m，地形为封闭实体（不再镂空）；局部原点对应 EPSG:4526 (38439950, 3842050) → 113.34454258,34.70489368；绝对海拔已在网页资产中减 235m（platform=235m 叠加后与真实海拔一致）；3D Tiles 1.1 单瓦片，Draco 压缩；红线外沿用原融合 DEM 并平滑过渡"
+    },
+    {
+      "id": "a11",
+      "name": "A-11 风雨操场",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/A11/a11-sports.ifc",
+      "origin": {
+        "lng": 113.348824,
+        "lat": 34.707944,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": -15,
+      "scale": 1,
+      "heightOffset": -13,
+      "opacity": 1,
+      "size": {
+        "length": 66.6,
+        "width": 65.2,
+        "height": 32.33
+      },
+      "components": "/models/A11/a11-components.json?v=2",
+      "note": "A-11 风雨操场（IFC2X3）浏览器直读：web-ifc 解析 .ifc 为合批网格并缓存 IndexedDB，3,157 个独立构件、6 个使用楼层（1F–4F、屋顶机房层、屋顶层，另含基础与中间结构标高）；水平位置按 DWG 总图 B22 建筑轮廓（59.8×59.8 m、边向 -15°）定位定向，中心 EPSG:4526 (38439950+394.40, 3842050+335.86)；竖向按图纸标注 ±0.000=222.00 m（最高点高程 249.65 − 最高点高度 27.65）相对网页场坪 235 m 取 heightOffset=-13 m；编辑模式可展开校准或拖动手柄微调"
+    },
+    {
+      "id": "ifc-dorm-11",
+      "name": "宿舍楼11",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.347089,
+        "lat": 34.708035,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 0,
+      "scale": 1.211,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 11：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新（按已校准的 ifc-dorm 向东平移约 90 m 复制）"
+    },
+    {
+      "id": "ifc-dorm-12",
+      "name": "宿舍楼12",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.347703,
+        "lat": 34.709171,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 0,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 12：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新（按已校准的 ifc-dorm-02 向东平移约 90 m 复制）"
+    },
+    {
+      "id": "ifc-dorm-13",
+      "name": "宿舍楼13",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.348552,
+        "lat": 34.709296,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": -178.33,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 13：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新（按已校准的 ifc-dorm-03 向东平移约 90 m 复制）"
+    },
+    {
+      "id": "ifc-dorm-14",
+      "name": "宿舍楼14",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.348098,
+        "lat": 34.709551,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 179.76,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 14：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新（按已校准的 ifc-dorm-04 向东平移约 90 m 复制）"
+    },
+    {
+      "id": "ifc-dorm-15",
+      "name": "宿舍楼15",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.348252,
+        "lat": 34.710334,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 150.67,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 15：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新（按已校准的 ifc-dorm-05 向东平移约 90 m 复制）"
+    },
+    {
+      "id": "ifc-dorm-16",
+      "name": "宿舍楼16",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.351681,
+        "lat": 34.706858,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": -182.08,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 16：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新（按已校准的 ifc-dorm-06 向东平移约 90 m 复制）"
+    },
+    {
+      "id": "ifc-dorm-17",
+      "name": "宿舍楼17",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.346483,
+        "lat": 34.709087,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 178.9,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 17：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新（按已校准的 ifc-dorm-07 向东平移约 90 m 复制）"
+    },
+    {
+      "id": "ifc-dorm-18",
+      "name": "宿舍楼18",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.346755,
+        "lat": 34.70838,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 1.51,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 18：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新（按已校准的 ifc-dorm-08 向东平移约 90 m 复制）"
+    },
+    {
+      "id": "ifc-dorm-19",
+      "name": "宿舍楼19",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.348464,
+        "lat": 34.709916,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": 120.96,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 19：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新（按已校准的 ifc-dorm-09 向东平移约 90 m 复制）"
+    },
+    {
+      "id": "ifc-dorm-20",
+      "name": "宿舍楼20",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/IFC/dormitory.ifc",
+      "origin": {
+        "lng": 113.348649,
+        "lat": 34.710071,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": -208.27,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 70.78,
+        "width": 39.49,
+        "height": 35.95
+      },
+      "components": "/models/IFC/dormitory-components.json?v=2",
+      "note": "宿舍楼 20：与 01 共用同一份 A-5-1 宿舍楼 IFC 导出文件，替换 IFC 后同步更新（按已校准的 ifc-dorm-10 向东平移约 90 m 复制）"
+    },
+    {
+      "id": "a2",
+      "name": "A-2 文科综合楼",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/A2/a2-comprehensive.ifc",
+      "origin": {
+        "lng": 113.352136,
+        "lat": 34.710219,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": -1.79,
+      "scale": 1,
+      "heightOffset": 4.5,
+      "opacity": 1,
+      "size": {
+        "length": 166.51,
+        "width": 95.43,
+        "height": 64.68
+      },
+      "components": "/models/A2/a2-comprehensive-components.json?v=2",
+      "note": "A-2 文科综合楼（IFC2X3）浏览器直读：web-ifc 解析 .ifc 为合批网格并缓存 IndexedDB，7,319 个独立构件、2,117,696 个三角面；13 个使用楼层（1F–5F、C区 6F–11F、D区 6F–7F，另含屋顶层/屋面层及基础与结构标高归入「其他标高」）；初始按 DWG 标注 A-2 点位落位、旋转/离地高度参考 A-1，编辑模式可展开「校准」或拖动手柄微调"
+    },
+    {
+      "id": "b4",
+      "name": "B-4 教育综合楼",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/B4/b4-education.ifc",
+      "origin": {
+        "lng": 113.3557634,
+        "lat": 34.7078705,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": -1.79,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 91.49,
+        "width": 124.92,
+        "height": 45.39
+      },
+      "components": "/models/B4/b4-education-components.json?v=1",
+      "note": "B-4 教育综合楼（IFC2X3）浏览器直读：web-ifc 解析 .ifc 为合批网格并缓存 IndexedDB，12,904 个独立构件、1,976,796 个三角面；10 个使用楼层（B1、1F–5F、屋面层、屋顶构架层、屋顶层、屋顶机房层，结构重复标高并入对应楼层，基础与中间结构标高归入「其他标高」）；初始按一期总平面 B-4 综合楼点位落位，旋转/离地高度参考 A-1/A-2 校准值，编辑模式可展开「校准」或拖动手柄微调"
+    },
+    {
+      "id": "b3",
+      "name": "B-3 教育组团",
+      "type": "ifc",
+      "enabled": true,
+      "url": "/models/B3/b3-education.ifc",
+      "origin": {
+        "lng": 113.3537827,
+        "lat": 34.7078825,
+        "height": 0,
+        "heading": 0
+      },
+      "rotation": -1.79,
+      "scale": 1,
+      "heightOffset": 0,
+      "opacity": 1,
+      "size": {
+        "length": 93.2,
+        "width": 120.45,
+        "height": 29.45
+      },
+      "components": "/models/B3/b3-education-components.json?v=1",
+      "note": "B-3 教育组团（IFC2X3）浏览器直读：web-ifc 解析 .ifc 为合批网格并缓存 IndexedDB，5,476 个独立构件、1,050,344 个三角面；11 个使用楼层（地上 5 层 1F–5F，另含低楼屋顶、屋顶构架层、屋顶层、坡屋面层、坡屋面顶层、屋顶楼梯间层；无地下室，基础与中间结构标高归入「其他标高」）；初始按一期总平面 B-3/B-4 院落对位落位，旋转/离地高度参考 A-1/A-2 校准值，编辑模式可展开「校准」或拖动手柄微调"
+    }
+  ],
+  "plans": [
+    {
+      "id": "plan-phase1",
+      "name": "一期总平面",
+      "url": "/data/plan-phase1.webp?v=6",
+      "urlMobile": "/data/plan-phase1-mobile.webp?v=6",
+      "enabled": false,
+      "alpha": 0.55,
+      "west": 113.34485725176705,
+      "south": 34.704814020026376,
+      "east": 113.35664698028194,
+      "north": 34.713950009792214,
+      "rotation": 0,
+      "note": "栅格图纸：编辑模式可点选、拖动、缩放、旋转；新增图纸只需在 plans 中追加一条配置"
+    }
+  ],
+  "calibration": {
+    "authority": "web/public/data/manifest.json",
+    "policy": "模型位姿（origin/rotation/scale/heightOffset）与图纸参数已固化：重建脚本只读，不得按包围盒或锚点重算；新增模型/图纸只追加，不重排",
+    "applyScript": "web/scripts/apply-calibration.mjs",
+    "pivots": "work/campus-plan/model-pivots.json"
+  }
+}

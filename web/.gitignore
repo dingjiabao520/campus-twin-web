@@ -1,0 +1,27 @@
+node_modules
+dist
+dist-ssr
+
+# 构建时由 scripts/copy-cesium.mjs 从 node_modules/cesium 生成
+public/cesium
+
+# 原始 .ifc 体积过大（最大 103MB，超出 GitHub 单文件 100MB 限制）：
+# 压缩版存放在 web/models-src/**/*.ifc.gz，构建前由 scripts/prepare-models.mjs 还原
+public/models/**/*.ifc
+
+# 本地环境变量与密钥一律不入库
+.env
+.env.*
+!.env.example
+*.local
+
+*.log
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln

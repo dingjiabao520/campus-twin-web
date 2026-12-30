@@ -1,0 +1,76 @@
+{
+  "type": "FeatureCollection",
+  "name": "campus_poi_tianditu",
+  "generatedAt": "2026-12-16T23:35:24+08:00",
+  "crs": "EPSG:4490",
+  "source": "天地图 地名搜索 v2.0（/v2/search）",
+  "note": "仅保留距校区原点 4km 内的 POI；天地图对新校区校内 POI 覆盖有限，缺失项需总平面图/现场采集补齐。",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "TDT-POI-0001",
+        "name": "碧桂园万山湖壹号",
+        "address": "河南省郑州市荥阳市城关乡",
+        "phone": "",
+        "poiType": "101",
+        "queryKey": "万山湖",
+        "distanceM": 1476.8,
+        "source": "tianditu",
+        "method": "api-search",
+        "status": "inferred"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.36175,
+          34.70275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "TDT-POI-0002",
+        "name": "加油站",
+        "address": "河南省郑州市荥阳市城关乡",
+        "phone": "",
+        "poiType": "101",
+        "queryKey": "公交站",
+        "distanceM": 3191.9,
+        "source": "tianditu",
+        "method": "api-search",
+        "status": "inferred"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.33283,
+          34.72961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "TDT-POI-0003",
+        "name": "郑州索河郊野公园",
+        "address": "河南省郑州市荥阳市城关乡",
+        "phone": "",
+        "poiType": "101",
+        "queryKey": "公园",
+        "distanceM": 3735.8,
+        "source": "tianditu",
+        "method": "api-search",
+        "status": "inferred"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.376705,
+          34.724681
+        ]
+      }
+    }
+  ]
+}

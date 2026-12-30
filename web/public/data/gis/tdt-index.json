@@ -1,0 +1,50 @@
+{
+  "schema": "campus.gis.tdt-index.v1",
+  "generatedAt": "2026-12-16T23:35:26+08:00",
+  "crs": "EPSG:4490",
+  "area": "郑州科技学院万山湖校区",
+  "datasets": [
+    {
+      "id": "tdt-geocode",
+      "file": "tdt-geocode.json",
+      "format": "json",
+      "count": 25,
+      "description": "校区原点、建筑轮廓质心与模型锚点的逆地理编码（地址、行政区、最近道路与 POI）"
+    },
+    {
+      "id": "tdt-poi",
+      "file": "tdt-poi.geojson",
+      "format": "geojson",
+      "count": 3,
+      "description": "校区周边 4km 内的 POI 点要素（天地图地名搜索）",
+      "emptyQueries": [
+        "校门: 4km 内无返回",
+        "郑州科技学院: 4km 内无返回",
+        "停车场: 4km 内无返回",
+        "医院: 4km 内无返回",
+        "学校: 4km 内无返回",
+        "超市: 4km 内无返回",
+        "餐厅: 4km 内无返回",
+        "酒店: 4km 内无返回",
+        "加油站: 4km 内无返回",
+        "地铁站: 4km 内无返回"
+      ]
+    },
+    {
+      "id": "tdt-external-routes",
+      "file": "tdt-external-routes.geojson",
+      "format": "geojson",
+      "count": 2,
+      "description": "校区对外的驾车联系通道（校际 / 荥阳城区方向）",
+      "notes": []
+    }
+  ],
+  "caveats": [
+    "天地图地名搜索对新校区（万山湖校区）校内 POI 覆盖不足，校内设施与校门点位仍需总平面图、现场采集或 DOM 矢量化补齐",
+    "天地图接口返回的周边 POI 与对外路线属于地理上下文，状态统一标为 inferred，不代表校内道路或管网",
+    "对外通道起点为校区南门（113.354756, 34.707037）；南门到东侧主路的 1.6km 接驳段采用人工确认路径（截图配准提取），非天地图自动生成",
+    "逆地理编码的乡镇字段与地址字段可能不一致（以接口原样为准）",
+    "坐标为 CGCS2000/经纬度，按 EPSG:4490 使用（与 WGS84 差异在厘米级）",
+    "Key 仅从 web/.env 读取，不写入输出文件"
+  ]
+}

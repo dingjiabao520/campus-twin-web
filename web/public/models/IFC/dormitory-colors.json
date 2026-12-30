@@ -1,0 +1,956 @@
+{
+ "schema": "campus.ifc-colors.v1",
+ "layerId": "ifc-dorm",
+ "source": {
+  "fileName": "单独宿舍不带商业.ifc",
+  "ifcStyleType": "IfcSurfaceStyle",
+  "styleCount": 11675,
+  "mapping": "IfcSurfaceStyle.Styles[].SurfaceColour → glTF COLOR_0（sRGB 0-1 直接乘 255）"
+ },
+ "note": "配色来自 IFC 自带的纯色表面样式，无贴图；对象内部有多个颜色时按三角面数取主色，完整分布见 colors 字段。",
+ "objects": [
+  {
+   "id": "proxy-01",
+   "label": "对象 01",
+   "globalId": "1_QN8TA$54Nf_86YCVzT06",
+   "dominant": [
+    255,
+    255,
+    255
+   ],
+   "dominantShare": 1.0,
+   "colors": [
+    {
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "hex": "#ffffff",
+     "triangles": 180
+    }
+   ]
+  },
+  {
+   "id": "proxy-02",
+   "label": "对象 02",
+   "globalId": "3VNSEoViXCfe$KhqRUgh75",
+   "dominant": [
+    255,
+    191,
+    0
+   ],
+   "dominantShare": 0.613,
+   "colors": [
+    {
+     "rgb": [
+      255,
+      191,
+      0
+     ],
+     "hex": "#ffbf00",
+     "triangles": 22176
+    },
+    {
+     "rgb": [
+      91,
+      81,
+      70
+     ],
+     "hex": "#5b5146",
+     "triangles": 9874
+    },
+    {
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "hex": "#ffffff",
+     "triangles": 3616
+    },
+    {
+     "rgb": [
+      211,
+      163,
+      124
+     ],
+     "hex": "#d3a37c",
+     "triangles": 280
+    },
+    {
+     "rgb": [
+      68,
+      64,
+      61
+     ],
+     "hex": "#44403d",
+     "triangles": 70
+    },
+    {
+     "rgb": [
+      128,
+      128,
+      128
+     ],
+     "hex": "#808080",
+     "triangles": 68
+    },
+    {
+     "rgb": [
+      255,
+      50,
+      50
+     ],
+     "hex": "#ff3232",
+     "triangles": 64
+    },
+    {
+     "rgb": [
+      151,
+      108,
+      75
+     ],
+     "hex": "#976c4b",
+     "triangles": 38
+    }
+   ]
+  },
+  {
+   "id": "proxy-03",
+   "label": "对象 03",
+   "globalId": "2WKuqAc7nDQf3YYmYEq$n8",
+   "dominant": [
+    255,
+    191,
+    0
+   ],
+   "dominantShare": 0.612,
+   "colors": [
+    {
+     "rgb": [
+      255,
+      191,
+      0
+     ],
+     "hex": "#ffbf00",
+     "triangles": 22176
+    },
+    {
+     "rgb": [
+      91,
+      81,
+      70
+     ],
+     "hex": "#5b5146",
+     "triangles": 10042
+    },
+    {
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "hex": "#ffffff",
+     "triangles": 3636
+    },
+    {
+     "rgb": [
+      211,
+      163,
+      124
+     ],
+     "hex": "#d3a37c",
+     "triangles": 184
+    },
+    {
+     "rgb": [
+      68,
+      64,
+      61
+     ],
+     "hex": "#44403d",
+     "triangles": 70
+    },
+    {
+     "rgb": [
+      128,
+      128,
+      128
+     ],
+     "hex": "#808080",
+     "triangles": 68
+    },
+    {
+     "rgb": [
+      255,
+      50,
+      50
+     ],
+     "hex": "#ff3232",
+     "triangles": 64
+    },
+    {
+     "rgb": [
+      151,
+      108,
+      75
+     ],
+     "hex": "#976c4b",
+     "triangles": 12
+    }
+   ]
+  },
+  {
+   "id": "proxy-04",
+   "label": "对象 04",
+   "globalId": "3rNNzwe8rArx_BGarUqWUb",
+   "dominant": [
+    255,
+    191,
+    0
+   ],
+   "dominantShare": 0.613,
+   "colors": [
+    {
+     "rgb": [
+      255,
+      191,
+      0
+     ],
+     "hex": "#ffbf00",
+     "triangles": 22176
+    },
+    {
+     "rgb": [
+      91,
+      81,
+      70
+     ],
+     "hex": "#5b5146",
+     "triangles": 9874
+    },
+    {
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "hex": "#ffffff",
+     "triangles": 3616
+    },
+    {
+     "rgb": [
+      211,
+      163,
+      124
+     ],
+     "hex": "#d3a37c",
+     "triangles": 280
+    },
+    {
+     "rgb": [
+      68,
+      64,
+      61
+     ],
+     "hex": "#44403d",
+     "triangles": 70
+    },
+    {
+     "rgb": [
+      128,
+      128,
+      128
+     ],
+     "hex": "#808080",
+     "triangles": 68
+    },
+    {
+     "rgb": [
+      255,
+      50,
+      50
+     ],
+     "hex": "#ff3232",
+     "triangles": 64
+    },
+    {
+     "rgb": [
+      151,
+      108,
+      75
+     ],
+     "hex": "#976c4b",
+     "triangles": 38
+    }
+   ]
+  },
+  {
+   "id": "proxy-05",
+   "label": "对象 05",
+   "globalId": "3epkMMpP51vBv0Hzo0fNaX",
+   "dominant": [
+    91,
+    81,
+    70
+   ],
+   "dominantShare": 1.0,
+   "colors": [
+    {
+     "rgb": [
+      91,
+      81,
+      70
+     ],
+     "hex": "#5b5146",
+     "triangles": 418
+    }
+   ]
+  },
+  {
+   "id": "proxy-06",
+   "label": "对象 06",
+   "globalId": "3_U1dlug15qP4kd6vwaA8n",
+   "dominant": [
+    255,
+    191,
+    0
+   ],
+   "dominantShare": 0.612,
+   "colors": [
+    {
+     "rgb": [
+      255,
+      191,
+      0
+     ],
+     "hex": "#ffbf00",
+     "triangles": 22176
+    },
+    {
+     "rgb": [
+      91,
+      81,
+      70
+     ],
+     "hex": "#5b5146",
+     "triangles": 10042
+    },
+    {
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "hex": "#ffffff",
+     "triangles": 3636
+    },
+    {
+     "rgb": [
+      211,
+      163,
+      124
+     ],
+     "hex": "#d3a37c",
+     "triangles": 184
+    },
+    {
+     "rgb": [
+      68,
+      64,
+      61
+     ],
+     "hex": "#44403d",
+     "triangles": 70
+    },
+    {
+     "rgb": [
+      128,
+      128,
+      128
+     ],
+     "hex": "#808080",
+     "triangles": 68
+    },
+    {
+     "rgb": [
+      255,
+      50,
+      50
+     ],
+     "hex": "#ff3232",
+     "triangles": 64
+    },
+    {
+     "rgb": [
+      151,
+      108,
+      75
+     ],
+     "hex": "#976c4b",
+     "triangles": 12
+    }
+   ]
+  },
+  {
+   "id": "proxy-07",
+   "label": "对象 07",
+   "globalId": "2btzuOQyzA1ORKaRL1fZPF",
+   "dominant": [
+    255,
+    255,
+    255
+   ],
+   "dominantShare": 1.0,
+   "colors": [
+    {
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "hex": "#ffffff",
+     "triangles": 180
+    }
+   ]
+  },
+  {
+   "id": "proxy-08",
+   "label": "对象 08",
+   "globalId": "0ywMG8$LP1WfPsMKgSFJUz",
+   "dominant": [
+    255,
+    255,
+    255
+   ],
+   "dominantShare": 1.0,
+   "colors": [
+    {
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "hex": "#ffffff",
+     "triangles": 134
+    }
+   ]
+  },
+  {
+   "id": "proxy-09",
+   "label": "对象 09",
+   "globalId": "1cVRrHwcT8MxW5VNU81ebA",
+   "dominant": [
+    255,
+    255,
+    255
+   ],
+   "dominantShare": 0.988,
+   "colors": [
+    {
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "hex": "#ffffff",
+     "triangles": 796836
+    },
+    {
+     "rgb": [
+      48,
+      48,
+      48
+     ],
+     "hex": "#303030",
+     "triangles": 8832
+    },
+    {
+     "rgb": [
+      91,
+      81,
+      70
+     ],
+     "hex": "#5b5146",
+     "triangles": 308
+    },
+    {
+     "rgb": [
+      151,
+      108,
+      75
+     ],
+     "hex": "#976c4b",
+     "triangles": 208
+    },
+    {
+     "rgb": [
+      68,
+      64,
+      61
+     ],
+     "hex": "#44403d",
+     "triangles": 128
+    },
+    {
+     "rgb": [
+      193,
+      193,
+      193
+     ],
+     "hex": "#c1c1c1",
+     "triangles": 60
+    },
+    {
+     "rgb": [
+      128,
+      128,
+      128
+     ],
+     "hex": "#808080",
+     "triangles": 2
+    }
+   ]
+  },
+  {
+   "id": "proxy-10",
+   "label": "对象 10",
+   "globalId": "3846La1YD4RePI5vpqJ0jk",
+   "dominant": [
+    91,
+    81,
+    70
+   ],
+   "dominantShare": 1.0,
+   "colors": [
+    {
+     "rgb": [
+      91,
+      81,
+      70
+     ],
+     "hex": "#5b5146",
+     "triangles": 418
+    }
+   ]
+  },
+  {
+   "id": "proxy-11",
+   "label": "对象 11",
+   "globalId": "2IgSY$NZ94JeiIoqIyiuOW",
+   "dominant": [
+    255,
+    191,
+    0
+   ],
+   "dominantShare": 0.613,
+   "colors": [
+    {
+     "rgb": [
+      255,
+      191,
+      0
+     ],
+     "hex": "#ffbf00",
+     "triangles": 22176
+    },
+    {
+     "rgb": [
+      91,
+      81,
+      70
+     ],
+     "hex": "#5b5146",
+     "triangles": 9874
+    },
+    {
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "hex": "#ffffff",
+     "triangles": 3616
+    },
+    {
+     "rgb": [
+      211,
+      163,
+      124
+     ],
+     "hex": "#d3a37c",
+     "triangles": 280
+    },
+    {
+     "rgb": [
+      68,
+      64,
+      61
+     ],
+     "hex": "#44403d",
+     "triangles": 70
+    },
+    {
+     "rgb": [
+      128,
+      128,
+      128
+     ],
+     "hex": "#808080",
+     "triangles": 68
+    },
+    {
+     "rgb": [
+      255,
+      50,
+      50
+     ],
+     "hex": "#ff3232",
+     "triangles": 64
+    },
+    {
+     "rgb": [
+      151,
+      108,
+      75
+     ],
+     "hex": "#976c4b",
+     "triangles": 38
+    }
+   ]
+  },
+  {
+   "id": "proxy-12",
+   "label": "对象 12",
+   "globalId": "20vl$i5w93_hc3oWGUaN8$",
+   "dominant": [
+    200,
+    200,
+    203
+   ],
+   "dominantShare": 1.0,
+   "colors": [
+    {
+     "rgb": [
+      200,
+      200,
+      203
+     ],
+     "hex": "#c8c8cb",
+     "triangles": 58
+    }
+   ]
+  },
+  {
+   "id": "proxy-13",
+   "label": "对象 13",
+   "globalId": "2ZCTAjKdnCXuG6QRW6$Xcs",
+   "dominant": [
+    255,
+    255,
+    255
+   ],
+   "dominantShare": 1.0,
+   "colors": [
+    {
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "hex": "#ffffff",
+     "triangles": 196
+    }
+   ]
+  },
+  {
+   "id": "proxy-14",
+   "label": "对象 14",
+   "globalId": "0FL334T4fCLA0vwodztiHW",
+   "dominant": [
+    255,
+    255,
+    255
+   ],
+   "dominantShare": 1.0,
+   "colors": [
+    {
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "hex": "#ffffff",
+     "triangles": 146
+    }
+   ]
+  },
+  {
+   "id": "proxy-15",
+   "label": "对象 15",
+   "globalId": "3YjNfyPtj3KB2tEPtRt_p1",
+   "dominant": [
+    255,
+    191,
+    0
+   ],
+   "dominantShare": 0.582,
+   "colors": [
+    {
+     "rgb": [
+      255,
+      191,
+      0
+     ],
+     "hex": "#ffbf00",
+     "triangles": 19404
+    },
+    {
+     "rgb": [
+      91,
+      81,
+      70
+     ],
+     "hex": "#5b5146",
+     "triangles": 10172
+    },
+    {
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "hex": "#ffffff",
+     "triangles": 3273
+    },
+    {
+     "rgb": [
+      68,
+      64,
+      61
+     ],
+     "hex": "#44403d",
+     "triangles": 274
+    },
+    {
+     "rgb": [
+      151,
+      108,
+      75
+     ],
+     "hex": "#976c4b",
+     "triangles": 126
+    },
+    {
+     "rgb": [
+      128,
+      128,
+      128
+     ],
+     "hex": "#808080",
+     "triangles": 60
+    },
+    {
+     "rgb": [
+      255,
+      50,
+      50
+     ],
+     "hex": "#ff3232",
+     "triangles": 56
+    }
+   ]
+  },
+  {
+   "id": "proxy-16",
+   "label": "对象 16",
+   "globalId": "0c78upwlbAO8Hs0g_i71br",
+   "dominant": [
+    255,
+    255,
+    255
+   ],
+   "dominantShare": 1.0,
+   "colors": [
+    {
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "hex": "#ffffff",
+     "triangles": 56
+    }
+   ]
+  },
+  {
+   "id": "proxy-17",
+   "label": "对象 17",
+   "globalId": "2bsaHVLAPBxwAeuCLtVZr6",
+   "dominant": [
+    200,
+    200,
+    203
+   ],
+   "dominantShare": 1.0,
+   "colors": [
+    {
+     "rgb": [
+      200,
+      200,
+      203
+     ],
+     "hex": "#c8c8cb",
+     "triangles": 61
+    }
+   ]
+  },
+  {
+   "id": "proxy-18",
+   "label": "对象 18",
+   "globalId": "3rwxFmshz82wt74v9HLbJg",
+   "dominant": [
+    255,
+    255,
+    255
+   ],
+   "dominantShare": 1.0,
+   "colors": [
+    {
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "hex": "#ffffff",
+     "triangles": 250218
+    }
+   ]
+  },
+  {
+   "id": "proxy-19",
+   "label": "对象 19",
+   "globalId": "2dMdlWvCD1iwHkODlhJa50",
+   "dominant": [
+    68,
+    64,
+    61
+   ],
+   "dominantShare": 0.496,
+   "colors": [
+    {
+     "rgb": [
+      68,
+      64,
+      61
+     ],
+     "hex": "#44403d",
+     "triangles": 400
+    },
+    {
+     "rgb": [
+      151,
+      108,
+      75
+     ],
+     "hex": "#976c4b",
+     "triangles": 360
+    },
+    {
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "hex": "#ffffff",
+     "triangles": 46
+    }
+   ]
+  },
+  {
+   "id": "proxy-20",
+   "label": "对象 20",
+   "globalId": "0LrfsDQLXFpP4xYGVZxN0c",
+   "dominant": [
+    91,
+    81,
+    70
+   ],
+   "dominantShare": 1.0,
+   "colors": [
+    {
+     "rgb": [
+      91,
+      81,
+      70
+     ],
+     "hex": "#5b5146",
+     "triangles": 52
+    }
+   ]
+  },
+  {
+   "id": "proxy-21",
+   "label": "对象 21",
+   "globalId": "0yw5KBhVL9WOLPQA4_QBQB",
+   "dominant": [
+    68,
+    64,
+    61
+   ],
+   "dominantShare": 0.496,
+   "colors": [
+    {
+     "rgb": [
+      68,
+      64,
+      61
+     ],
+     "hex": "#44403d",
+     "triangles": 400
+    },
+    {
+     "rgb": [
+      151,
+      108,
+      75
+     ],
+     "hex": "#976c4b",
+     "triangles": 360
+    },
+    {
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "hex": "#ffffff",
+     "triangles": 46
+    }
+   ]
+  },
+  {
+   "id": "proxy-22",
+   "label": "对象 22",
+   "globalId": "361cPww$TFruQnbg6JnDHw",
+   "dominant": [
+    200,
+    200,
+    203
+   ],
+   "dominantShare": 1.0,
+   "colors": [
+    {
+     "rgb": [
+      200,
+      200,
+      203
+     ],
+     "hex": "#c8c8cb",
+     "triangles": 30
+    }
+   ]
+  }
+ ]
+}

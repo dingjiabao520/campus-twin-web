@@ -1,0 +1,77 @@
+:root {
+  --bg-0: #03080f;
+  --bg-1: #061320;
+  --bg-2: #0a2134;
+
+  --panel: rgba(8, 24, 40, 0.62);
+  --panel-solid: #071624;
+  --panel-hover: rgba(13, 40, 64, 0.68);
+  --line: rgba(0, 229, 255, 0.22);
+  --line-strong: rgba(0, 229, 255, 0.58);
+  --line-soft: rgba(120, 180, 220, 0.14);
+
+  --text-1: #eaf6ff;
+  --text-2: #9ab1c9;
+  --text-3: #63809b;
+
+  --accent: #00e5ff;
+  --accent-2: #2f7cff;
+  --accent-3: #8b5cf6;
+  --ok: #22d3a6;
+  --warn: #ffb020;
+  --danger: #ff5a6a;
+
+  --header-h: 70px;
+  --left-w: 320px;
+  --right-w: 360px;
+  --dock-h: 72px;
+  --gap: 16px;
+  --radius: 6px;
+
+  /* 玻璃拟态 + 科技渐变体系 */
+  --grad-panel: linear-gradient(158deg, rgba(14, 54, 92, 0.6) 0%, rgba(5, 18, 32, 0.42) 55%, rgba(9, 33, 58, 0.58) 100%);
+  --grad-card:
+    linear-gradient(155deg, rgba(20, 66, 104, 0.56) 0%, rgba(7, 22, 38, 0.34) 46%, rgba(10, 38, 64, 0.52) 100%);
+  --grad-border: linear-gradient(
+    150deg,
+    rgba(84, 240, 255, 0.68) 0%,
+    rgba(58, 123, 255, 0.14) 36%,
+    rgba(139, 92, 246, 0.2) 62%,
+    rgba(0, 229, 255, 0.5) 100%
+  );
+  --grad-border-soft: linear-gradient(
+    150deg,
+    rgba(120, 220, 255, 0.3) 0%,
+    rgba(58, 123, 255, 0.06) 45%,
+    rgba(0, 229, 255, 0.22) 100%
+  );
+  --grad-accent: linear-gradient(120deg, #00e5ff 0%, #2f7cff 58%, #8b5cf6 100%);
+  --grad-accent-soft: linear-gradient(120deg, rgba(0, 229, 255, 0.22) 0%, rgba(47, 124, 255, 0.16) 60%, rgba(139, 92, 246, 0.18) 100%);
+  --grad-title: linear-gradient(
+    100deg,
+    #ffffff 0%,
+    #a6efff 16%,
+    #5fd4ff 34%,
+    #eafcff 48%,
+    #3f8dff 68%,
+    #7fe6ff 86%,
+    #ffffff 100%
+  );
+  --grad-head: linear-gradient(
+    180deg,
+    rgba(3, 12, 22, 0.94) 0%,
+    rgba(6, 24, 40, 0.66) 62%,
+    rgba(4, 16, 28, 0.12) 100%
+  );
+  --grad-dock: linear-gradient(180deg, rgba(14, 48, 80, 0.62) 0%, rgba(4, 14, 26, 0.74) 100%);
+  --grad-sweep: linear-gradient(90deg, transparent 0%, rgba(0, 229, 255, 0.9) 50%, transparent 100%);
+
+  --glow-cyan: 0 0 18px rgba(0, 229, 255, 0.32);
+  --glow-cyan-strong: 0 0 26px rgba(0, 229, 255, 0.5);
+  --glow-blue: 0 0 28px rgba(47, 124, 255, 0.35);
+
+  --font-cn: "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-num: "DIN Alternate", "Barlow Condensed", "Roboto Mono", monospace;
+
+  --shadow-panel: 0 18px 42px rgba(0, 0, 0, 0.42);
+}

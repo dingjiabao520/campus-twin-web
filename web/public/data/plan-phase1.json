@@ -1,0 +1,69 @@
+{
+  "image": "plan-phase1.webp",
+  "rect": {
+    "west": 113.34485725176705,
+    "south": 34.704814020026376,
+    "east": 113.35664698028194,
+    "north": 34.713950009792214
+  },
+  "width": 2452,
+  "height": 2304,
+  "m_per_px": 0.44,
+  "rotation": 0,
+  "source": "校方新版总平面（红线内）；v6 按卫星影像锚点重新精配准（整体相似变换已烘焙进栅格）",
+  "M_newpx_to_frame_px": [
+    [
+      0.26682714,
+      0.002819,
+      -181.822419
+    ],
+    [
+      -0.00280992,
+      0.26682722,
+      -32.60417814
+    ]
+  ],
+  "src_image_px": [
+    12723,
+    9000
+  ],
+  "src_m_per_px": 0.117404,
+  "alpha": "红线虚线所围内域与旧版已接受外轮廓取并集（含红线走廊与跨界图形），红线外其余透明；v5 修复 v4 沿线走廊与暖色植被被误裁",
+  "legacy": "旧版由 PDF 重采样，M_pdfpx_to_mosaicpx 见 mask_match.json",
+  "version": 6,
+  "registration": {
+    "method": "图纸建筑轮廓法向 vs 卫星梯度（z18 天地图），逐栋匹配后整体最小二乘相似变换",
+    "anchors_used": 12,
+    "anchors": "宿舍/西侧排楼 9 栋 + 中部教学组团 2 栋 + 东侧 B-3/B-4 院落 1 栋",
+    "fit_mosaic_px": {
+      "tx": 7.992,
+      "ty": 2.243,
+      "scale": 0.98953,
+      "theta_deg": -0.3043,
+      "pivot": [
+        1407.7,
+        2958.2
+      ]
+    },
+    "scale_change": "-1.05%（图纸按 0.44 m/px 略偏大，重采样后约 0.4446 m/px 等效）",
+    "residual_m": {
+      "mean": 1.3,
+      "median": 0.91,
+      "p90": 2.82,
+      "max_inlier": 3.33
+    },
+    "zones_residual_m": {
+      "dorm_west_x_lt_1100": { "n": 9, "mean": 0.89, "max": 3.33 },
+      "core_teach_1100_1900": { "n": 2, "mean": 2.81, "max": 2.82 },
+      "east_B3B4_x_ge_1900": { "n": 1, "mean": 1.98, "max": 1.98 }
+    },
+    "track_probe_m": {
+      "before_v5_shift": [7.6, 3.4],
+      "after_v6_residual": [-1.5, 1.0],
+      "note": "跑道椭圆整体已由约 8 m 降到约 2 m；南部个别改绘建筑（c_y 3114-3492）位移互相矛盾，整体变换无法同时满足"
+    },
+    "systematic_offset": "锚点残差均值 (0.01,0.13) m，基本无整体平移残差；仅南北向残留约 0.3% 比例差，在已测跨度内约 ±1.1 m",
+    "cache_version": "v6",
+    "previous": "v5 只对齐到旧 PDF 框架（5 个 DWG 控制点），与卫星存在系统性偏差"
+  }
+}

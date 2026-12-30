@@ -1,0 +1,24 @@
+{
+  "name": "campus-twin-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "BIM+GIS 智慧校园三维管理平台 - 阶段一展示版",
+  "scripts": {
+    "copy:cesium": "node scripts/copy-cesium.mjs",
+    "semantic:build": "node scripts/build-semantic-baseplate.mjs",
+    "dev": "npm run copy:cesium && vite",
+    "build": "npm run copy:cesium && tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "cesium": "1.147.0",
+    "web-ifc": "^0.0.81"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.5.1",
+    "sharp": "^0.35.5",
+    "typescript": "5.7.2",
+    "vite": "6.3.5"
+  }
+}
